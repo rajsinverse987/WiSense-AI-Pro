@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Caches / tooling
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Trained artefacts (regenerate with `python -m src.train`)
+models/*.joblib
+models/*.json
+
+# Data (keep dirs, ignore large dumps)
+data/raw/*
+data/processed/*
+data/synthetic/*
+!data/**/.gitkeep
+
+# OS
+.DS_Store
